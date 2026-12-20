@@ -59,3 +59,15 @@ jobs:
             strscan
             timeout
 ```
+
+## Inputs
+
+- `gemfile_lock_a`
+  - Path to Gemfile.lock.
+  - Required
+- `gemfile_lock_b`
+  - Path to Gemfile.lock.
+  - Required
+- `ignore`
+  - Space-separated list of gem names to ignore. Gems written here are ignored even if there are differences.
+  - Optional
