@@ -70,4 +70,3 @@ jobs:
   - Required
 - `ignore`
   - Space-separated list of gem names to ignore. Gems written here are ignored even if there are differences.
-  - Optional
