@@ -20,8 +20,8 @@ module GemfileDiff
     end
 
     def call
-      specs.each_with_object({}) do |specification, hash|
-        hash[specification.name] = specification.version.to_s
+      specs.to_h do |specification|
+        [specification.name, specification.version.to_s]
       end
     end
 
